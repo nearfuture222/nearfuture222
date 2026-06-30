@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Palestras | NearFuture</title>
+
+
+    <link rel="stylesheet" href="palestras.css">
+    <link rel="stylesheet" href="style.css">
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="shortcut icon" href="images/logofeira.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="arealogo">
+
+        <a href="index.html">
+            <img src="images/logofeira.png" class="logo" alt="NearFuture">
+        </a>
+
+        <h1 class="textologo">
+            Near<span>Future</span>
+        </h1>
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">Início</a>
+
+        <a href="palestras.html" class="ativo">Palestras</a>
+
+        <a href="#">Oficinas</a>
+
+        <a href="index.html#sobre">Sobre</a>
+
+        <a href="#">Contato</a>
+
+    </nav>
+
+    <div class="btnnav">
+
+        <div id="botoesLogin">
+
+            <a class="btn1" href="cadastro.html">
+                Inscreva-se
+            </a>
+
+            <a class="btn2" href="login.html">
+                Login
+            </a>
+
+        </div>
+
+        <div id="usuarioLogado" class="usuarioLogado">
+
+            <span>
+                Olá,
+                <strong id="nomeUsuario"></strong>
+            </span>
+
+            <button id="btnSair">
+                Sair
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<section class="bannerPalestras">
+
+    <h1>Palestras da <span>NearFuture</span></h1>
+
+    <p>
+
+        Conheça especialistas de diversas áreas, participe das palestras e descubra novas possibilidades para sua carreira.
+
+    </p>
+    
+
+</section>
+
+
+<section class="pesquisaFiltro">
+
+    <input
+
+        type="text"
+
+        id="pesquisa"
+
+        placeholder="Pesquisar palestra..."
+
+    >
+
+
+    <select id="filtroarea">
+
+        <option value="todas">Todas as áreas</option>
+
+        <option value="tecnologia">Tecnologia</option>
+
+        <option value="saude">Saúde</option>
+
+        <option value="engenharia">Engenharia</option>
+
+        <option value="design">Design</option>
+
+        <option value="negocios">Negócios</option>
+
+    </select>
+
+</section>
+
+
+<section class="containerpalestras">
+
+    <!-- IA -->
+
+    <div class="cardpalestra" data-area="tecnologia">
+
+        <span class="badge tecnologia">
+            Tecnologia
+        </span>
+
+        <img src="images/imgiafeira.png" alt="IA">
+
+        <h3>Futuro da Inteligência Artificial</h3>
+
+        <p class="palestrante">
+
+            Lucas Andrade
+
+        </p>
+
+        <p class="descricao">
+
+            Descubra como a Inteligência Artificial está revolucionando carreiras, empresas e o mercado de trabalho.
+
+        </p>
+
+        <div class="infos">
+
+            <p>📅 15/06/2026</p>
+
+            <p>🕙 10:00 às 11:00</p>
+
+            <p>📍 Auditório 1</p>
+
+        </div>
+
+        <p class="vagas">
+
+            Vagas restantes:
+            <strong>30</strong>
+
+        </p>
+
+        <button class="btninscrever">
+
+            Inscrever-se
+
+        </button>
+
+    </div>
+
+
+    <!-- Saúde -->
+
+    <div class="cardpalestra" data-area="saude">
+
+        <span class="badge saude">
+            Saúde
+        </span>
+
+        <img src="images/imgsaudefeira.png" alt="Saúde">
+
+        <h3>Carreiras na Área da Saúde</h3>
+
+        <p class="palestrante">
+
+            Dr. Roberto Almeida
+
+        </p>
+
+        <p class="descricao">
+
+            Conheça as profissões em alta, tendências e oportunidades no setor da saúde.
+
+        </p>
+
+        <div class="infos">
+
+            <p>📅 16/06/2026</p>
+
+            <p>🕦 11:30 às 12:30</p>
+
+            <p>📍 Auditório 3</p>
+
+        </div>
+
+        <p class="vagas">
+
+            Vagas restantes:
+            <strong>18</strong>
+
+        </p>
+
+        <button class="btninscrever">
+
+            Inscrever-se
+
+        </button>
+
+    </div>
+
+
+    <!-- Engenharia -->
+
+    <div class="cardpalestra" data-area="engenharia">
+
+        <span class="badge engenharia">
+
+            Engenharia
+
+        </span>
+
+        <img src="images/imgengenhariafeira.png" alt="Engenharia">
+
+        <h3>Engenharia Moderna e Inovação</h3>
+
+        <p class="palestrante">
+
+            Ana Beatriz Ramos
+
+        </p>
+
+        <p class="descricao">
+
+            Descubra como a engenharia está transformando cidades, empresas e tecnologias.
+
+        </p>
+
+        <div class="infos">
+
+            <p>📅 20/06/2026</p>
+
+            <p>🕐 13:00 às 14:00</p>
+
+            <p>📍 Auditório 2</p>
+
+        </div>
+
+        <p class="vagas">
+
+            Vagas restantes:
+            <strong>12</strong>
+
+        </p>
+
+        <button class="btninscrever">
+
+            Inscrever-se
+
+        </button>
+
+    </div>
+
+
+    <!-- Design -->
+
+    <div class="cardpalestra" data-area="design">
+
+        <span class="badge design">
+
+            Design
+
+        </span>
+
+        <img src="images/imgdesignfeira.png" alt="Design">
+
+        <h3>Design e Criatividade</h3>
+
+        <p class="palestrante">
+
+            Mariana Lopes
+
+        </p>
+
+        <p class="descricao">
+
+            Branding, UX/UI, criação digital e as tendências do design para os próximos anos.
+
+        </p>
+
+        <div class="infos">
+
+            <p>📅 21/06/2026</p>
+
+            <p>🕒 15:00 às 16:00</p>
+
+            <p>📍 Sala 05</p>
+
+        </div>
+
+        <p class="vagas">
+
+            Vagas restantes:
+            <strong>25</strong>
+
+        </p>
+
+        <button class="btninscrever">
+
+            Inscrever-se
+
+        </button>
+
+    </div>
+
+
+    <!-- Negócios -->
+
+    <div class="cardpalestra" data-area="negocios">
+
+        <span class="badge negocios">
+
+            Negócios
+
+        </span>
+
+        <img src="images/imgempreendedorismofeira.png" alt="Empreendedorismo">
+
+        <h3>Empreendedorismo Jovem</h3>
+
+        <p class="palestrante">
+
+            Thiago Mendes
+
+        </p>
+
+        <p class="descricao">
+
+            Aprenda como transformar ideias em negócios e desenvolver uma carreira empreendedora.
+
+        </p>
+
+        <div class="infos">
+
+            <p>📅 22/06/2026</p>
+
+            <p>🕟 16:30 às 17:30</p>
+
+            <p>📍 Auditório 1</p>
+
+        </div>
+
+        <p class="vagas">
+
+            Vagas restantes:
+            <strong>40</strong>
+
+        </p>
+
+        <button class="btninscrever">
+
+            Inscrever-se
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<p id="nenhumaPalestra">
+
+    Nenhuma palestra encontrada.
+
+</p>
+
+
+<footer>
+
+    <div class="footeresquerda">
+
+        <img src="images/logofeira.png" class="logofooter" alt="NearFuture">
+
+        <p>
+
+            Near<span>Future</span> – Construindo o futuro profissional.
+
+        </p>
+
+    </div>
+
+    <div class="footerdireita">
+
+        <h3>Contato</h3>
+
+<p>nearfuture@gmail.com</p>
+
+<p>(24) 99999-9999</p>
+
+<p>Volta Redonda - RJ</p>
+
+    
+
+        <div class="redessociais">
+
+            <a href="#">
+
+                <img src="images/logofeirainsta.png" alt="Instagram">
+
+            </a>
+
+            <a href="#">
+
+                <img src="images/logofeiraface.png" alt="Facebook">
+
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="scripts/auth.js"></script>
+
+<script src="scripts/palestras.js"></script>
+<script src="palestras.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <title>Login | NearFuture</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="images/logofeira.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <div class="imgpessoalogin">
+        <img src="images/imgloginfeira.png" alt="Login">
+    </div>
+
+    <div class="form2">
+
+        <a href="index.html" class="btnvoltar">
+            <img src="images/setafeira.png" alt="Voltar">
+        </a>
+
+        <h1 class="titulo">Entrar</h1>
+
+        <p class="subtitulo">
+            Bem-vindo de volta à <span>NearFuture</span>.
+        </p>
+
+        <form id="formLogin" novalidate>
+
+            <div class="inps">
+
+                <label>E-mail</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Digite seu e-mail">
+
+                <span class="erro"></span>
+
+            </div>
+
+            <div class="inps">
+    <label for="senha">Senha</label>
+
+    <div class="campo-senha">
+        <input
+            type="password"
+            id="senha"
+            placeholder="Digite sua senha"
+            required>
+
+              <span class="olho" id="toggleSenha">
+    <i class="bi bi-eye"></i>
+</span>
+    </div>
+
+                <span class="erro"></span>
+
+            </div>
+
+            <button class="btnenviar" type="submit">
+                Entrar
+            </button>
+
+            <p class="textocadastro">
+
+                Ainda não possui conta?
+
+                <a href="cadastro.html">
+                    Cadastre-se
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+    <script src="scripts/login.js"></script>
+
+</body>
+
+</html>
